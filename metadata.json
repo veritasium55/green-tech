@@ -1,0 +1,6 @@
+{
+  "name": "Green Tech — Observatorio y Huerta Inteligente",
+  "description": "Plataforma eco-responsable de Innova Schools Cota para identificar plagas (babosas, araña roja y ácaros), medir riego exacto en mililitros con Micro:bit y contener el deterioro de ecosistemas quebradizos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
